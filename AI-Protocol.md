@@ -1,4 +1,4 @@
-### _This section documents the "Brain" of the agent (main.py)._
+_This section documents the "Brain" of the agent (main.py)._
 
 ## 🧠 The Core Directive
 

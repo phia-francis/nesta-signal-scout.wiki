@@ -28,4 +28,4 @@
 
 <br>
 
-<small>© 2025 Nesta Discovery Team</small>
+<small>© 2025 Nesta Discovery Hub</small>

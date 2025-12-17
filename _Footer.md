@@ -9,4 +9,4 @@
 
 <br>
 
-> **Nesta Discovery Team** > [Nesta.org.uk](https://www.nesta.org.uk) | [Report a Bug](https://github.com/nesta/signal-scout/issues)
+> **Nesta Discovery Hub** > [Nesta.org.uk](https://www.nesta.org.uk) | [Report a Bug](https://github.com/nesta/signal-scout/issues)

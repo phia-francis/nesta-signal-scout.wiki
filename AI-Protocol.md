@@ -36,6 +36,6 @@ Signals are graded on three dimensions (0-10):
 
 * _High_: Passed legislation/Physical Pilots.
 
-3. **Evocativeness**: The "What the Hell?" factor.
+3. **Evocativeness**: The "What!?" factor.
 
 * _High_: Shocking, visual, or deeply counter-intuitive.

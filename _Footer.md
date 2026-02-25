@@ -1,12 +1,10 @@
 ---
+<div align="center">
+
+**Signal Scout Pro Max** — *Strategic Foresight & Horizon Scanning*
+
+Created by the **Mission Discovery Team** at [**Nesta**](https://www.nesta.org.uk) 🇬🇧
 <br>
+Licensed under the [MIT Licence](LICENSE) • [View Repository](https://github.com/phia-francis/nesta-signal-scout)
 
-| **Navigation** | **Resources** |
-| :--- | :--- |
-| 🏠 [Home](#page-1-home--overview) | 🧠 [AI Protocol](#page-3-the-ai-protocol) |
-| 📖 [User Guide](#page-2-user-guide-for-researchers) | 🛠️ [Architecture](#page-4-technical-architecture) |
-| 🎨 [Brand Guidelines](#page-6-brand--visual-identity) | 🚀 [Deployment](#page-5-deployment--maintenance) |
-
-<br>
-
-> **Nesta Discovery Hub** > [Nesta.org.uk](https://www.nesta.org.uk) | [Report a Bug](https://github.com/nesta/signal-scout/issues)
+</div>

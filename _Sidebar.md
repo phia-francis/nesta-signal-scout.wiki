@@ -10,7 +10,7 @@
 
 ### 📚 Resources
 
-* [🔗 **Open App**](https://nesta-signal-scout.onrender.com)
+* [🔗 **Open App**](https://phia-francis.github.io/nesta-signal-scout)
 * [🐛 Report a Bug](../../issues/new?template=bug_report.md)
 * [✨ Request Feature](../../issues/new?template=feature_request.md)
 * [🌍 Nesta Website](https://www.nesta.org.uk/)

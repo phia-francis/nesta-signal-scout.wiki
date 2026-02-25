@@ -1,31 +1,16 @@
-### 📡 Signal Scout
+### 🧭 Navigation
 
-**Start Here**
-* [🏠 Home & Overview](Page-1-Home-&-Overview)
-* [📖 User Guide](Page-2-User-Guide-for-Researchers)
+* [[🏠 Home|Home]]
+* [[📖 User Manual|User-Manual]]
+* [[💡 Prompting Tips|Prompting-Tips]]
+* [[💻 Developer Guide|Developer-Guide]]
+* [[🚀 Deployment & Ops|Deployment-Ops]]
+* [[🔧 Troubleshooting|Troubleshooting]]
+* [[📊 Data Schema|Data-Schema]]
 
-**The Engine**
-* [🧠 The AI Protocol](Page-3-The-AI-Protocol)
-* [🛠️ Architecture](Page-4-Technical-Architecture)
+### 📚 Resources
 
-**Operations**
-* [🚀 Deployment](Page-5-Deployment-&-Maintenance)
-* [🎨 Brand Identity](Page-6-Brand-&-Visual-Identity)
-
----
-
-**Quick Links**
 * [🔗 **Open App**](https://nesta-signal-scout.onrender.com)
-* [📂 View Source](https://github.com/nesta/signal-scout)
-* [🐛 Report Issue](https://github.com/nesta/signal-scout/issues)
-
-<br>
-
-**Missions**
-* 🟢 Sustainable Future
-* 🔴 Healthy Life
-* 🟣 Fairer Start
-
-<br>
-
-<small>© 2025 Nesta Discovery Hub</small>
+* [🐛 Report a Bug](../../issues/new?template=bug_report.md)
+* [✨ Request Feature](../../issues/new?template=feature_request.md)
+* [🌍 Nesta Website](https://www.nesta.org.uk/)

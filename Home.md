@@ -1,15 +1,19 @@
-## 📡 What is Signal Scout?
+# Welcome to Signal Scout Pro Max
 
-Signal Scout is an automated horizon scanning agent designed for Nesta’s Discovery Hub. Unlike standard search engines or generic chatbots, it is engineered to find "Weak Signals"—early indicators of change that are currently obscure but have high potential for disruption.
+**Signal Scout Pro Max** is the advanced evolution of Nesta's strategic foresight agent. It is designed to automate the discovery, synthesis, and governance of emerging trends, acting as a force multiplier for research teams.
 
-It acts as a Lead Foresight Researcher, performing live web searches to find evidence-based innovations, filtering out "corporate fluff," and aligning findings with Nesta’s three core missions.
+## Key Capabilities
 
-## 🚀 Key Capabilities
+* **⚡ Mini Radar:** Rapid horizon scanning of web, news, and social signals.
+* **🧠 Deep Dive Research:** Generates a single **Master Research Card** synthesising insights from academic papers and expert sources.
+* **🕸️ Interactive Network Graph:** Visualise hidden connections between signals and narrative themes.
+* **📥 Governance Queue:** A strict "Human-in-the-Loop" triage system to accept or reject AI findings before they enter the Signal Vault.
 
-* The "Friction Method": The agent deliberately searches for conflict (e.g., "lawsuits", "unregulated", "black market") to find edges of innovation.
+## Navigation
 
-* Live Web Verification: It does not rely on memory. If it cannot find a live URL source, it discards the signal.
+* **[User Manual](User-Manual)**: Learn how to run scans, interpret visualisations, and govern data.
+* **[Developer Guide](Developer-Guide)**: System architecture, local setup, and deployment instructions.
+* **[Data Schema](Data-Schema)**: Understanding the V2 Signal Vault and strict-append logic.
 
-* Mission Intelligence: Automatically categorizes signals into A Fairer Start, A Healthy Life, or A Sustainable Future.
-
-* Database Integration: One-click saving to the central Discovery Hub Google Sheet.
+---
+*Maintained by the Mission Discovery Team at Nesta.*

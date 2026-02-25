@@ -1,19 +1,20 @@
 # Welcome to Signal Scout Pro Max
 
-**Signal Scout Pro Max** is the advanced evolution of Nesta's strategic foresight agent. It is designed to automate the discovery, synthesis, and governance of emerging trends, acting as a force multiplier for research teams.
+**Signal Scout Pro Max** is the advanced evolution of Nesta's strategic foresight agent. It serves as a "force multiplier" for the Mission Discovery Team, automating the tedious parts of horizon scanning so analysts can focus on synthesis and strategy.
 
-## Key Capabilities
+## 🎯 Purpose
+The tool is designed to answer three key questions:
+1.  **What is new?** (Mini Radar: Rapidly surfacing weak signals).
+2.  **What does it mean?** (Deep Dive: Synthesising academic and grey literature).
+3.  **How is it connected?** (Network Graph: Visualising hidden thematic links).
 
-* **⚡ Mini Radar:** Rapid horizon scanning of web, news, and social signals.
-* **🧠 Deep Dive Research:** Generates a single **Master Research Card** synthesising insights from academic papers and expert sources.
-* **🕸️ Interactive Network Graph:** Visualise hidden connections between signals and narrative themes.
-* **📥 Governance Queue:** A strict "Human-in-the-Loop" triage system to accept or reject AI findings before they enter the Signal Vault.
+## 🚀 Quick Links
 
-## Navigation
-
-* **[User Manual](User-Manual)**: Learn how to run scans, interpret visualisations, and govern data.
-* **[Developer Guide](Developer-Guide)**: System architecture, local setup, and deployment instructions.
-* **[Data Schema](Data-Schema)**: Understanding the V2 Signal Vault and strict-append logic.
+| For Analysts | For Developers |
+| :--- | :--- |
+| [**User Manual**](User-Manual) <br> *How to run scans, triage signals, and export data.* | [**Developer Guide**](Developer-Guide) <br> *Architecture, code structure, and local setup.* |
+| [**Prompting Tips**](Prompting-Tips) <br> *How to write queries that get the best results.* | [**Deployment & Ops**](Deployment-Ops) <br> *Managing Render, GitHub Pages, and Secrets.* |
+| [**Troubleshooting**](Troubleshooting) <br> *Common errors and how to fix them.* | [**Data Schema**](Data-Schema) <br> *Understanding the Google Sheets integration.* |
 
 ---
-*Maintained by the Mission Discovery Team at Nesta.*
+*Maintained by the Mission Discovery Team at [Nesta](https://www.nesta.org.uk/).*
